@@ -1,4 +1,4 @@
-"""Animate the SCP AI Agent architecture from local SVG stage renders."""
+"""Animate the CloudOps AI Agent architecture from local SVG stage renders."""
 from pathlib import Path
 from PIL import Image,ImageDraw,ImageChops
 import math,json

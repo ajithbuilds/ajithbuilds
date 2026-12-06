@@ -15,23 +15,23 @@ def panel(x,y,w,h,title,lines,active=False,accent='#b7cce6',size=19):
  return s
 
 def diagram(active=-1):
- s=f'''<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1060" viewBox="0 0 1440 1060" role="img" aria-labelledby="title desc"><title id="title">Platform engineering — infrastructure delivery, GitOps and reliability</title><desc id="desc">GitHub Actions and Terraform golden paths provision shared Azure infrastructure using plan gates and just-in-time RBAC. Workload charts and environment configuration in Git are reconciled by Argo CD across DEV, INT and PROD AKS clusters. Controlled promotion and rolling updates are supported by verification gates and drift controls. Prometheus and Grafana provide SLI/SLO health signals. The profile reports three clusters, over 120 nodes collectively, over nine microservices, and 99.9 percent availability.</desc>{DEFS}<rect width="1440" height="1060" rx="24" fill="url(#bg)"/><ellipse cx="410" cy="450" rx="650" ry="620" fill="url(#cyan)"/><ellipse cx="1160" cy="560" rx="650" ry="620" fill="url(#violet)"/><g font-family="Helvetica, Arial, sans-serif">'''
+ s=f'''<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1060" viewBox="0 0 1440 1060" role="img" aria-labelledby="title desc"><title id="title">Platform engineering — infrastructure delivery, GitOps and reliability</title><desc id="desc">GitHub Actions and Terraform golden paths provision shared Azure infrastructure using plan gates and just-in-time RBAC. Workload charts and environment configuration in Git are reconciled by Argo CD across DEV, INT and PROD AKS clusters. Controlled promotion and rolling updates are supported by verification gates and drift controls. Prometheus and Grafana provide SLI/SLO health signals. The profile reports four clusters, over 150 nodes collectively, multiple microservices, and 99.9 percent availability.</desc>{DEFS}<rect width="1440" height="1060" rx="24" fill="url(#bg)"/><ellipse cx="410" cy="450" rx="650" ry="620" fill="url(#cyan)"/><ellipse cx="1160" cy="560" rx="650" ry="620" fill="url(#violet)"/><g font-family="Helvetica, Arial, sans-serif">'''
  s+=txt(30,48,'Platforms that teams can build on.',34,'#f1f6ff',True)
- s+=txt(31,83,'3 AKS clusters  ·  120+ nodes across DEV / INT / PROD  ·  9+ microservices  ·  99.9% platform uptime',19,'#9fb9d6')
+ s+=txt(31,83,'4 AKS clusters  ·  150+ nodes across DEV / INT / PROD  ·  multiple microservices  ·  99.9% platform uptime',19,'#9fb9d6')
  s+=txt(30,132,'01  INFRASTRUCTURE DELIVERY  /  TERRAFORM GOLDEN PATHS',16,'#a8cce8',True)
  s+=panel(30,165,260,178,'GitHub source / PR',['Reusable Terraform modules','Environment configuration','Infrastructure changes'],active==0,size=18)
  s+=panel(335,165,330,178,'GitHub Actions',['Run infrastructure workflow','Validate the proposed change','Plan-before-apply gates','Just-in-time RBAC'],active==0,'#b6cdea')
- s+=panel(710,165,320,178,'Terraform',['Apply the planned change','Dependency-aware lifecycle','45+ Azure resource types','Provision in under 10 minutes'],active==1,'#c6b0ef')
+ s+=panel(710,165,320,178,'Terraform',['Apply the planned change','Dependency-aware lifecycle','Core Azure services','Provision within minutes'],active==1,'#c6b0ef')
  s+=panel(1075,165,335,178,'Azure foundation',['AKS · ACR · Key Vault','Networking · PostgreSQL','Shared platform resources','Infrastructure as code'],active==1,'#a5d3ea')
  for pts in ['290,240 335,240','665,240 710,240','1030,240 1075,240']:s+=arrow(pts,'#adcde7')
  s+=txt(30,380,'02  GITOPS DELIVERY  /  CHARTS + VALUES → DESIRED STATE',16,'#bda8ec',True)
  s+=panel(30,407,360,171,'Workload configuration in Git',['Helm charts and environment values','Versioned desired state','DEV → INT → PROD promotion'],active==2,'#b5cce7',18)
  s+=panel(430,407,390,171,'Argo CD',['App-of-apps pattern','Reconcile charts and environment values','Deploy the desired state to AKS','GitOps drift controls'],active==2,'#c6b0ef')
- s+=panel(860,407,550,171,'Controlled platform changes',['Rolling updates across 15+ platform components','Verification gates around upgrades and promotion','Health and drift signals inform operational decisions','Zero-downtime platform upgrades'],active==5,'#a9dfc8')
+ s+=panel(860,407,550,171,'Controlled platform changes',['Rolling updates across multiple platform components','Verification gates around upgrades and promotion','Health and drift signals inform operational decisions','Zero-downtime platform upgrades'],active==5,'#a9dfc8')
  s+=arrow('390,489 430,489','#b5c6e8')
  # Argo reconciles all environments; promotion is a separate gated path.
  for x in [230,720,1210]:s+=arrow(f'625,578 625,650 {x},650 {x},662','#9dbdda',True)
- s+=txt(30,643,'03  AKS ENVIRONMENTS  /  120+ NODES COLLECTIVELY',16,'#a0c9e6',True)
+ s+=txt(30,643,'03  AKS ENVIRONMENTS  /  150+ NODES COLLECTIVELY',16,'#a0c9e6',True)
  for j,(x,name,role) in enumerate([(30,'DEV','Develop and validate'),(520,'INT','Integrate and verify'),(1010,'PROD','Operate production workloads')]):
   s+=panel(x,662,400,167,name,[role,'AKS workloads · Helm-managed configuration','Terraform-provisioned infrastructure'],active==3,'#a8d9ce')
  for pts in ['430,749 520,749','920,749 1010,749']:s+=arrow(pts,'#9cdbbc')

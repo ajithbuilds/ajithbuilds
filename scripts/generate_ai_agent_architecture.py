@@ -1,4 +1,4 @@
-"""Public-facing architecture based on the user's SCP Option A/B reference."""
+"""Public-facing architecture based on the user's CloudOps Option A/B reference."""
 from pathlib import Path
 from architecture_symbols import title_with_icon,symbol
 import json,xml.etree.ElementTree as ET
@@ -16,8 +16,8 @@ def panel(x,y,w,h,title,lines,active=False,accent='#b3c8e6',title_size=19):
  return s
 
 def diagram(active=-1):
- s=f'''<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1050" viewBox="0 0 1440 1050" role="img" aria-labelledby="title desc"><title id="title">SCP AI Agent — persistent RAG and tool orchestration</title><desc id="desc">Option B indexes documentation into Azure AI Search and stores conversation history in Cosmos DB. An authenticated Fastify request enters LangGraph, retrieves hybrid search context, evaluates the question through a model proxy, and either responds or calls AWS, Azure and ServiceNow tools before evaluating again. The document compares Option A in-memory storage with Option B persistent storage. Graph checkpoint state remains in RAM in both designs.</desc>{DEFS}<rect width="1440" height="1050" rx="24" fill="url(#bg)"/><ellipse cx="400" cy="400" rx="650" ry="600" fill="url(#cyan)"/><ellipse cx="1160" cy="530" rx="650" ry="590" fill="url(#violet)"/><g font-family="Helvetica, Arial, sans-serif">'''
- s+=txt(30,48,'SCP AI Agent. Context into action.',34,'#f1f6ff',True)
+ s=f'''<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1050" viewBox="0 0 1440 1050" role="img" aria-labelledby="title desc"><title id="title">CloudOps AI Agent — persistent RAG and tool orchestration</title><desc id="desc">Option B indexes documentation into Azure AI Search and stores conversation history in Cosmos DB. An authenticated Fastify request enters LangGraph, retrieves hybrid search context, evaluates the question through a model proxy, and either responds or calls AWS, Azure and ServiceNow tools before evaluating again. The document compares Option A in-memory storage with Option B persistent storage. Graph checkpoint state remains in RAM in both designs.</desc>{DEFS}<rect width="1440" height="1050" rx="24" fill="url(#bg)"/><ellipse cx="400" cy="400" rx="650" ry="600" fill="url(#cyan)"/><ellipse cx="1160" cy="530" rx="650" ry="590" fill="url(#violet)"/><g font-family="Helvetica, Arial, sans-serif">'''
+ s+=txt(30,48,'CloudOps AI Agent. Context into action.',34,'#f1f6ff',True)
  s+=txt(31,83,'Option B  /  Persistent retrieval + conversation history  /  LangGraph orchestration',19,'#96b3d1')
  s+=txt(30,126,'01  INDEX WHEN DOCUMENTATION CHANGES',16,'#bfa4ee',True)
  s+=panel(30,158,230,113,'Documentation',['Git repository','Markdown source'],active==0)
@@ -34,7 +34,7 @@ def diagram(active=-1):
  s+=panel(548,383,230,230,'Retrieve',['Embed the query','Azure AI Search','Vector + BM25','RRF combines results','Semantic reranking','Top context results'],active==2,'#a6cff1')
  s+=panel(810,383,250,230,'Evaluate question',['Language-model call','Through model proxy','Ground answer in context','Tool call requested?','Yes → tools  /  No → reply'],active==3,'#d2b8f6')
  s+=panel(1090,383,300,88,'Respond',['Answer + session identifiers'],active==5,'#a3e2c4')
- s+=panel(1090,515,300,125,'Tool execution',['9 CRUD tools','AWS · Azure · ServiceNow','Return results to evaluator'],active==4,'#a3e2c4')
+ s+=panel(1090,515,300,125,'Tool execution',['Cloud CRUD tools','AWS · Azure · ServiceNow','Return results to evaluator'],active==4,'#a3e2c4')
  s+=arrow('1240,271 1240,296 663,296 663,383','#9fcae4',True)
  s+=arrow('778,478 810,478','#c7b2f2')+arrow('1060,425 1090,425','#b0e4cf')+arrow('1060,559 1090,559','#b0e4cf')
  s+=arrow('1240,640 1240,710 935,710 935,613','#9ce0c7',True)+txt(981,700,'TOOL RESULT → RE-EVALUATE',14,'#a1d7c3')
@@ -53,4 +53,4 @@ def diagram(active=-1):
 for i in range(6):(TMP/f'stage-{i}.svg').write_text(diagram(i))
 (OUT/'ai-agent-glass-architecture.svg').write_text(diagram())
 (TMP/'flows.json').write_text(json.dumps(FLOWS))
-print('Authored SCP AI Agent glass architecture and six animation stages.')
+print('Authored CloudOps AI Agent glass architecture and six animation stages.')

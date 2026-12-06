@@ -1,5 +1,5 @@
 {
-  "readme_sha256": "fbf4eb36cf16a89a8e4073b0aab526e9363e60435563bd67304d2d12817423c0",
+  "readme_sha256": "9f44d1ee04d0f4d3426059258c4462b40afeeee7be43c0e072bac42d4d397baf",
   "asset_sha256": {
     "assets/certifications/cards/aws.svg": "e391fd1e5d61292248fe7723dcd439ce207a035ba9468964ed5e0d143811e1f8",
     "assets/certifications/cards/azure.svg": "10cd78d370f1e796b9a6a0bd15301b417083a1e73bf1c15cba225c94822d4524",
@@ -63,9 +63,9 @@
     "assets/static/tech/ruby.png": "22197d08b32abf302e10a4615aa624906dd956ae51fc1c897e353f7c71c831de",
     "assets/static/tech/terraform.png": "5bef0ba5abac23cc33da9bae49dc2ae79ceac2a831ca7cf8426264ade318a8fe",
     "assets/static/tech/vault.png": "1557484d66c7cf91b0cbd43b717cb7d55fa27ee14c8702beac53bf06b0a87057",
-    "assets/static/work/ai-agent-glass-architecture.png": "ea3207e95088f8a68541f20dfcebd4806df9691fec0f75577e2703f6a0629101",
-    "assets/static/work/finops-glass-architecture.png": "ef54d76ad6aabbd7991c53b5fbc1b3698c645cd361a8d0f22be79c7b3cd10eac",
-    "assets/static/work/platform-glass-architecture.png": "748a41d68c829124fe7c9cf9f875b6b167920dca842445f66e16d0cb437f4bb3",
+    "assets/static/work/ai-agent-glass-architecture.png": "d2e50412713b1c1c1a6760ab8de298aac71dbdb2931b4bc9a827587bc6a9a943",
+    "assets/static/work/finops-glass-architecture.png": "f85f3d621144d35bec4f1d02348f3e8134decef88f1b46404ef95eb4b6d3a226",
+    "assets/static/work/platform-glass-architecture.png": "c7e474ddc67cf0278b6f744b012e21ecfcddd5ea7af2103e56143853fa6789a8",
     "assets/static/work/reliability-glass-architecture.png": "c007b3340ff33752136d8e30edc6796d127b91bb38635da9103ad02a2da6ccc2",
     "assets/tech/ansible.gif": "649faa05bb00a95e7808903820d2687b642e52235f23bcca8a06301da33382aa",
     "assets/tech/argocd.gif": "efbf71ce05bc9e13b92ac18c2ee56604b1b566565bab55e7dcbee6aa71e8824f",
@@ -97,9 +97,9 @@
     "assets/tech/ruby.gif": "6a739fc90fe279daed83d90eb5f60687483cbd88d578f915789ffc7f292b440e",
     "assets/tech/terraform.gif": "a76a2c2cf4ae119a239af3ddec6226dbe8ce4d307e8aeb47832ad3ccc7825a4f",
     "assets/tech/vault.gif": "af32c87f1acb28275bccc769736f21a5e5c303ab466544a59bf618f20ef4caef",
-    "assets/work/ai-agent-glass-architecture.gif": "4b9401763584df339264b0edd0af22ef6ad5ba38223662aeb4216391cc54cc2f",
-    "assets/work/finops-glass-architecture.gif": "fd4211ffd6c4de12aa01b5399a4f68c61a00e9d5d9a632e228d11bab190ca54f",
-    "assets/work/platform-glass-architecture.gif": "e450c2b927db2577ed4d6aa415084711184b89a38746ff0f40189ed4aa648c19",
+    "assets/work/ai-agent-glass-architecture.gif": "86a8bb2f01ec36a5dc2adabbc343524a2261e52b29813eab5075e1e609fd02ec",
+    "assets/work/finops-glass-architecture.gif": "86a2bd6b3bafd8669d414f0d9b34bbf7d24a0a0ab3124a1c6b72a7d9ba79570b",
+    "assets/work/platform-glass-architecture.gif": "14b529604fc4d1d25a88e200e67e2a4148a0b6e388e072fd8734580afedc5280",
     "assets/work/reliability-glass-architecture.gif": "979dec6fd1c11863ac02fa3e3be590fea92e6698d50aa6c90f7fc466691f9550"
   },
   "animated_assets": 40,

@@ -15,7 +15,7 @@ def panel(x,y,w,h,title,lines,active=False,accent='#b7cce6',size=19):
  return s
 
 def diagram(active=-1):
- s=f'''<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" role="img" aria-labelledby="title desc"><title id="title">SCP FinOps — from allocation and usage to verified optimization</title><desc id="desc">Azure Cost Management, Prometheus and Resource Graph feed a weekly Azure Function. Azure OpenAI correlates allocation, usage and cost to recommend right-sizing, scheduling or SKU changes. Cosmos DB stores results for a report or portal. Applying a right-sizing recommendation creates a GitHub pull request, which the customer reviews and merges before GitHub Actions and Terraform update the workload. The system observes CPU limits, OOM events and latency for 48 hours before reporting the outcome.</desc>{DEFS}<rect width="1440" height="960" rx="24" fill="url(#bg)"/><ellipse cx="410" cy="430" rx="650" ry="550" fill="url(#cyan)"/><ellipse cx="1160" cy="510" rx="650" ry="560" fill="url(#violet)"/><g font-family="Helvetica, Arial, sans-serif">'''
+ s=f'''<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" role="img" aria-labelledby="title desc"><title id="title">CloudOps FinOps — from allocation and usage to verified optimization</title><desc id="desc">Azure Cost Management, Prometheus and Resource Graph feed a weekly Azure Function. Azure OpenAI correlates allocation, usage and cost to recommend right-sizing, scheduling or SKU changes. Cosmos DB stores results for a report or portal. Applying a right-sizing recommendation creates a GitHub pull request, which the customer reviews and merges before GitHub Actions and Terraform update the workload. The system observes CPU limits, OOM events and latency for a few days before reporting the outcome.</desc>{DEFS}<rect width="1440" height="960" rx="24" fill="url(#bg)"/><ellipse cx="410" cy="430" rx="650" ry="550" fill="url(#cyan)"/><ellipse cx="1160" cy="510" rx="650" ry="560" fill="url(#violet)"/><g font-family="Helvetica, Arial, sans-serif">'''
  s+=txt(30,48,'Cloud spend. From signals to controlled change.',34,'#f1f6ff',True)
  s+=txt(31,83,'Allocated resources vs actual usage  /  Reviewable recommendations  /  Verified outcomes',19,'#9fb9d6')
  s+=txt(30,126,'01  COLLECT EXISTING SIGNALS FOR THE SAME PERIOD',16,'#9fc7e5',True)
@@ -35,7 +35,7 @@ def diagram(active=-1):
  s+=panel(30,632,250,145,'GitHub pull request',['Update appsconfig.json','CPU / memory proposal','Reviewable configuration'],active==3,'#b4cdeb',18)
  s+=panel(315,632,250,145,'Customer review',['Inspect proposed change','Review risk and savings','Approve and merge'],active==3,'#d4bef4',18)
  s+=panel(600,632,320,145,'GitHub Actions + Terraform',['Apply the reviewed change','Update the container workload','Keep delivery reproducible'],active==4,'#b0cfee',18)
- s+=panel(965,632,445,145,'Observe for 48 hours',['CPU within limits?  /  No OOM kills?','Latency unchanged?  /  SLIs healthy?','Validate outcome before reporting success'],active==5,'#a1e0c3',19)
+ s+=panel(965,632,445,145,'Observe for a few days',['CPU within limits?  /  No OOM kills?','Latency unchanged?  /  SLIs healthy?','Validate outcome before reporting success'],active==5,'#a1e0c3',19)
  for pts in ['280,704 315,704','565,704 600,704','920,704 965,704']:s+=arrow(pts,'#9fdec7')
  s+=arrow('1180,777 1180,805 1418,805 1418,550 1408,550','#89c3b0',True)
  s+=txt(30,821,'OTHER RECOMMENDATIONS  /  SEPARATE EXECUTION PATHS',15,'#9fb9d4',True)

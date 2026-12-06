@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/static/impact.png" /><img src="assets/impact.gif" width="1200" alt="Selected outcomes: 99.9% platform availability at BMW; 65% faster deployments at Cognizant for Western Union; 50K+ monthly AIOps queries at BMW. Animated uptime pulse, build-to-release handoff, and AI query flow." /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/static/impact.png" /><img src="assets/impact.gif" width="1200" alt="Selected outcomes: 99.9% platform uptime at BMW; 65% faster deployments at Cognizant for Western Union; 50K+ monthly AIOps queries at BMW. Animated uptime pulse, build-to-release handoff, and AI query flow." /></picture>
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@
 
 I’m **AJITH KUMAR BALASUBRAMANIAN**, a Senior DevOps / Platform Engineer with **8+ years of experience** building cloud-native platforms and operating production infrastructure across **AWS, Azure, and GCP**.
 
-At **BMW TechWorks India**, I work on the BMW Group Standard Cloud Platform: internal developer platforms, Kubernetes operations, secure delivery paths, and production reliability for **200+ engineers**.
+At **BMW TechWorks India**, I work on a Cloud Operations Platform: internal developer platforms, Kubernetes operations, secure delivery paths, and production reliability for **hundreds of engineers**.
 
 My focus is practical automation—from self-service infrastructure and incident response to RAG agents, AI-assisted root-cause analysis, and cloud cost optimization.
 
@@ -47,9 +47,9 @@ My focus is practical automation—from self-service infrastructure and incident
 
 ### ☁️ 01 / Platform Engineering
 
-Operate **3 AKS clusters and 120+ nodes** across development, integration, and production for 9+ microservices. Maintain **99.9% platform uptime** with Argo CD, Helm, GitOps drift controls, and SLI/SLO dashboards. Upgraded 15+ platform components with zero downtime using rolling updates and verification gates.
+Operate **4 AKS clusters and 150+ nodes** across development, integration, and production for multiple microservices. Maintain **99.9% platform uptime** with Argo CD, Helm, GitOps drift controls, and SLI/SLO dashboards. Upgraded multiple platform components with zero downtime using rolling updates and verification gates.
 
-Automated lifecycle management for **45+ Azure resource types**, bringing provisioning from hours to **under 10 minutes**, with Terraform golden paths, GitHub Actions, and just-in-time RBAC.
+Automated lifecycle management for **core Azure infrastructure services**, reducing provisioning time from hours to **minutes**, with Terraform golden paths, GitHub Actions, and just-in-time RBAC.
 
 **AKS · Argo CD · Terraform · GitHub Actions · Prometheus · Grafana**
 
@@ -68,7 +68,7 @@ Automated lifecycle management for **45+ Azure resource types**, bringing provis
 
 ### 🛡️ 02 / Reliability Automation
 
-Built a self-healing Kubernetes sidecar to refresh Azure AD tokens for Grafana PostgreSQL data sources across **10+ databases**, eliminating production authentication failures. Lead P1 incident response, coordinate rollback and failover, and turn postmortems into preventive actions and runbook improvements.
+Built a self-healing Kubernetes sidecar to refresh Azure AD tokens for Grafana PostgreSQL data sources across **multiple databases**, eliminating production authentication failures. Lead P1 incident response, coordinate rollback and failover, and turn postmortems into preventive actions and runbook improvements.
 
 [Explore the public token-refresher repository ↗](https://github.com/ajithbuilds/grafana-postgres-token-refresher)
 
@@ -85,7 +85,7 @@ Built a self-healing Kubernetes sidecar to refresh Azure AD tokens for Grafana P
 
 ### 🧠 03 / AIOps & Knowledge Retrieval
 
-Built a production AIOps agent using LangGraph, Claude/GPT-4, and Azure AI Search. Hybrid vector/BM25 retrieval and semantic reranking support **50K+ monthly queries** and **80% faster documentation lookup** for 200+ engineers. Also built production incident RCA and GitOps drift-detection engines.
+Built a production AIOps agent using LangGraph, Claude/GPT-4, and Azure AI Search. Hybrid vector/BM25 retrieval and semantic reranking support **50K+ monthly queries** and **80% faster documentation lookup** for hundreds of engineers. Also built production incident RCA and GitOps drift-detection engines.
 
 **LangGraph · Azure AI Search · Azure OpenAI · RAG · AIOps**
 
@@ -94,7 +94,7 @@ Built a production AIOps agent using LangGraph, Claude/GPT-4, and Azure AI Searc
 </p>
 
 <p align="center">
-  <a href="assets/work/ai-agent-glass-architecture.svg" aria-label="Open full-size architecture diagram"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/static/work/ai-agent-glass-architecture.png" /><img src="assets/work/ai-agent-glass-architecture.gif" width="960" alt="Animated SCP AI Agent Option B architecture: document indexing, authenticated Fastify requests, Azure AI Search hybrid retrieval, LangGraph model evaluation, tool execution and result loop, and Cosmos DB history, feedback and analytics. A compact comparison shows Option A in-memory storage versus Option B persistent storage." loading="lazy" /></picture></a>
+  <a href="assets/work/ai-agent-glass-architecture.svg" aria-label="Open full-size architecture diagram"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/static/work/ai-agent-glass-architecture.png" /><img src="assets/work/ai-agent-glass-architecture.gif" width="960" alt="Animated CloudOps AI Agent Option B architecture: document indexing, authenticated Fastify requests, Azure AI Search hybrid retrieval, LangGraph model evaluation, tool execution and result loop, and Cosmos DB history, feedback and analytics. A compact comparison shows Option A in-memory storage versus Option B persistent storage." loading="lazy" /></picture></a>
 </p>
 
 [Open full-size AI agent diagram ↗](assets/work/ai-agent-glass-architecture.svg)
@@ -104,12 +104,12 @@ Built a production AIOps agent using LangGraph, Claude/GPT-4, and Azure AI Searc
 
 ### ⚡ 04 / FinOps & Cloud Optimization
 
-Built an AI-driven FinOps pipeline that identified **45% cloud cost waste** and **over €200/month in potential savings per customer**. Right-sizing recommendations become GitHub PRs, flow through Terraform and GitHub Actions, and remain under SLI observation for 48 hours before being closed.
+Built an AI-driven FinOps pipeline that identified **45% cloud cost waste** and **over €200/month in potential savings per customer**. Right-sizing recommendations become GitHub PRs, flow through Terraform and GitHub Actions, and remain under SLI observation for a few days before being closed.
 
 **Azure Cost Management · PromQL · GPT-4o · Azure Functions · Terraform**
 
 <p align="center">
-  <a href="assets/work/finops-glass-architecture.svg" aria-label="Open full-size architecture diagram"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/static/work/finops-glass-architecture.png" /><img src="assets/work/finops-glass-architecture.gif" width="960" alt="Animated FinOps architecture: Azure Cost Management, Prometheus usage and Resource Graph feed a weekly Azure Function and GPT-4o analysis. Cosmos DB stores recommendations for a customer report. Apply Now creates a GitHub PR; customer review and merge precede GitHub Actions and Terraform, followed by 48-hour SLI observation. Database scheduling and SKU changes are separate recommendation paths." loading="lazy" /></picture></a>
+  <a href="assets/work/finops-glass-architecture.svg" aria-label="Open full-size architecture diagram"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/static/work/finops-glass-architecture.png" /><img src="assets/work/finops-glass-architecture.gif" width="960" alt="Animated FinOps architecture: Azure Cost Management, Prometheus usage and Resource Graph feed a weekly Azure Function and GPT-4o analysis. Cosmos DB stores recommendations for a customer report. Apply Now creates a GitHub PR; customer review and merge precede GitHub Actions and Terraform, followed by multi-day SLI observation. Database scheduling and SKU changes are separate recommendation paths." loading="lazy" /></picture></a>
 </p>
 
 [Open full-size FinOps diagram ↗](assets/work/finops-glass-architecture.svg)
@@ -127,7 +127,7 @@ Built an AI-driven FinOps pipeline that identified **45% cloud cost waste** and 
   <tbody>
     <tr>
       <td><a href="https://www.bmwtechworks.in/"><img src="assets/companies/bmw-techworks-full.svg" width="140" alt="BMW TechWorks India — BMW, MINI and A TATA TECHNOLOGIES Joint Venture" /></a><br /><strong>BMW TechWorks India</strong></td>
-      <td><strong>Senior DevOps / Platform Engineer</strong><br />BMW Group · Standard Cloud Platform<br /><sub>Kubernetes · GitOps · SRE · AIOps</sub></td>
+      <td><strong>Senior DevOps / Platform Engineer</strong><br />BMW Group · Cloud Operations Platform<br /><sub>Kubernetes · GitOps · SRE · AIOps</sub></td>
       <td>Mar 2025<br />— present</td>
     </tr>
     <tr>
@@ -151,7 +151,7 @@ Built an AI-driven FinOps pipeline that identified **45% cloud cost waste** and 
 **Earlier career highlights**
 
 - **Hexaware / Air India:** reduced deployment errors by **60%** with GitOps; rehearsed disaster recovery to RTO under 1 hour and RPO under 15 minutes; automated TLS rotation for 20+ microservices.
-- **Cognizant / Western Union:** reduced deployment time by **65%** across 10+ services, lowered EC2 compute spend by **35%**, and managed 150+ AWS resources through Terraform.
+- **Cognizant / Western Union:** reduced deployment time by **65%** across multiple services, lowered EC2 compute spend by **35%**, and managed 150+ AWS resources through Terraform.
 - **Atria Convergence Technologies:** monitored network health, investigated routing and WAN incidents, and coordinated service restoration with field engineers and vendors.
 
 <br />
